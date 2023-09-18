@@ -21,7 +21,7 @@ After integration into the existing pipes:
 
 ![mounted valves](https://github.com/essagl/tuya-spring-boot-aircal-heat-pump-adapter/blob/master/documentation/images/MountedValves.jpg)
 
-The water flow is marked here:
+The return water can now flow back to the gas heater and back to the heat pump:
 
 ![water flow](https://github.com/essagl/tuya-spring-boot-aircal-heat-pump-adapter/blob/master/documentation/images/MountedValvesFlow.jpg)
 
