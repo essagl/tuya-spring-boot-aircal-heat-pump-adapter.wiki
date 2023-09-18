@@ -9,4 +9,9 @@ In this example the integrated heat pump is an [AirCal Master Heater mono-block 
 
 ![Heat Pump image](https://github.com/essagl/tuya-spring-boot-aircal-heat-pump-adapter/blob/master/documentation/images/47_WaermepumpeFront.jpg)
 
+In our case we had to integrate the three way valve (8) and two check valves (7) into the existing piping.
+
+
+
+
 The heating logic to run the heat pump in coexistence with the gas heater and without installing an additional buffer tank is based on [this heat pump adapter](https://github.com/essagl/tuya-spring-boot-aircal-heat-pump-adapter) which itself is based on [the tuya java connector](https://github.com/tuya/tuya-connector)   
