@@ -5,7 +5,7 @@ This Howto shows an example how you could integrate a heat pump into an existing
 
 ![Hydraulicplan](https://github.com/essagl/tuya-spring-boot-aircal-heat-pump-adapter/blob/master/documentation/images/Hydraulicplan-tree-way-valve-in-return-line.jpg)
 
-The integrated heat pump is an [AirCal Master Heater mono-block heatpump](https://www.aircalheatpump.com/product/detail/r32-monobloc-heating-and-cooling-dc-inverter-heat-pump.html)
+In this example the integrated heat pump is an [AirCal Master Heater mono-block heatpump](https://www.aircalheatpump.com/product/detail/r32-monobloc-heating-and-cooling-dc-inverter-heat-pump.html)
 
 ![Heat Pump image](https://github.com/essagl/tuya-spring-boot-aircal-heat-pump-adapter/blob/master/documentation/images/47_WaermepumpeFront.jpg)
 
