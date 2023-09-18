@@ -1,0 +1,1 @@
+Hydraulic plan for gas boiler with heat pump parallel operation and a three-way valve in the return line.
