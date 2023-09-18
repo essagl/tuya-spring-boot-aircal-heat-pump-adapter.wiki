@@ -27,6 +27,6 @@ The return water can now flow back to the gas heater and back to the heat pump:
 
 The gas boiler is running again and the feed-line and back-line connections for the heat pump are in place:
 
-![feedline_backline](https://github.com/essagl/tuya-spring-boot-aircal-heat-pump-adapter/blob/master/documentation/images/feedline-backline.jpg)
+![feedline_backline](https://github.com/essagl/tuya-spring-boot-aircal-heat-pump-adapter/blob/master/documentation/images/feedline_backline.jpg)
 
 The heating logic to run the heat pump in coexistence with the gas heater and without installing an additional buffer tank is based on [this heat pump adapter](https://github.com/essagl/tuya-spring-boot-aircal-heat-pump-adapter) which itself is based on [the tuya java connector](https://github.com/tuya/tuya-connector)   
