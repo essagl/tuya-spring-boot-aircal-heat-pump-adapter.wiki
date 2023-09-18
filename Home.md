@@ -21,5 +21,9 @@ After integration into the existing pipes:
 
 ![mounted valves](https://github.com/essagl/tuya-spring-boot-aircal-heat-pump-adapter/blob/master/documentation/images/MountedValves.jpg)
 
+The water flow is marked here:
+
+![water flow](https://github.com/essagl/tuya-spring-boot-aircal-heat-pump-adapter/blob/master/documentation/images/MountedValvesFlow.jpg)
+
 
 The heating logic to run the heat pump in coexistence with the gas heater and without installing an additional buffer tank is based on [this heat pump adapter](https://github.com/essagl/tuya-spring-boot-aircal-heat-pump-adapter) which itself is based on [the tuya java connector](https://github.com/tuya/tuya-connector)   
