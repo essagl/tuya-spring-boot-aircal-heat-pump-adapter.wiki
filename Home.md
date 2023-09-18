@@ -29,4 +29,8 @@ The gas boiler is running again and the feed-line and back-line connections for 
 
 ![feedline_backline](https://github.com/essagl/tuya-spring-boot-aircal-heat-pump-adapter/blob/master/documentation/images/feedline_backline.jpg)
 
+The third check valve is mounted in the back line to the heat pump:
+
+![heatpump_backline](https://github.com/essagl/tuya-spring-boot-aircal-heat-pump-adapter/blob/master/documentation/images/checkValveHeatPumpBackline.jpg)
+
 The heating logic to run the heat pump in coexistence with the gas heater and without installing an additional buffer tank is based on [this heat pump adapter](https://github.com/essagl/tuya-spring-boot-aircal-heat-pump-adapter) which itself is based on [the tuya java connector](https://github.com/tuya/tuya-connector)   
