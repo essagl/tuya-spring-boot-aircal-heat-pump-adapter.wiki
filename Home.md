@@ -1,7 +1,10 @@
 ## Welcome to the Heat pump integration HowTo!
 Many houses are already equipped with gas heating for hot water and heating.
 
-This HowTo shows an example how you could integrate a heat pump into an existing gas heating without disabling the gas heater. The integrated heat pump is an [AirCal Master Heater monobloc heatpump](https://www.aircalheatpump.com/product/detail/r32-monobloc-heating-and-cooling-dc-inverter-heat-pump.html)
+This HowTo shows an example how you could integrate a heat pump into an existing gas heating without disabling the gas heater. 
+
+
+The integrated heat pump is an [AirCal Master Heater monobloc heatpump](https://www.aircalheatpump.com/product/detail/r32-monobloc-heating-and-cooling-dc-inverter-heat-pump.html)
 
 ![Heat Pump image](https://github.com/essagl/tuya-spring-boot-aircal-heat-pump-adapter/blob/master/documentation/images/47_WaermepumpeFront.jpg)
 
