@@ -15,6 +15,11 @@ In our case we had to integrate the three way valve (8) and two check valves (7)
 
 The prepared valve block is ready to be mounted:
 
-![back line gas boiler](https://github.com/essagl/tuya-spring-boot-aircal-heat-pump-adapter/blob/master/documentation/images/PreparedValves.jpg)
+![prepared valves](https://github.com/essagl/tuya-spring-boot-aircal-heat-pump-adapter/blob/master/documentation/images/PreparedValves.jpg)
+
+After integration into the existing pipes:
+
+![mounted valves](https://github.com/essagl/tuya-spring-boot-aircal-heat-pump-adapter/blob/master/documentation/images/MountedValves.jpg)
+
 
 The heating logic to run the heat pump in coexistence with the gas heater and without installing an additional buffer tank is based on [this heat pump adapter](https://github.com/essagl/tuya-spring-boot-aircal-heat-pump-adapter) which itself is based on [the tuya java connector](https://github.com/tuya/tuya-connector)   
