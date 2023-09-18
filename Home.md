@@ -33,4 +33,7 @@ The third check valve is mounted in the back line to the heat pump:
 
 ![heatpump_backline](https://github.com/essagl/tuya-spring-boot-aircal-heat-pump-adapter/blob/master/documentation/images/checkValveHeatPumpBackline.jpg)
 
-The heating logic to run the heat pump in coexistence with the gas heater and without installing an additional buffer tank is based on [this heat pump adapter](https://github.com/essagl/tuya-spring-boot-aircal-heat-pump-adapter) which itself is based on [the tuya java connector](https://github.com/tuya/tuya-connector)   
+At this point the hydraulic plan has been implemented. As there is no additional buffer tank installed, the heating logic build into the heat pump does not satisfy the requirements. 
+
+The heating logic to run the heat pump in coexistence with the gas heater and without installing an additional buffer tank is based on [this heat pump adapter](https://github.com/essagl/tuya-spring-boot-aircal-heat-pump-adapter) which itself is based on [the tuya java connector](https://github.com/tuya/tuya-connector) 
+ 
