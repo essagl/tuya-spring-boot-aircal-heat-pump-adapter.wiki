@@ -1,7 +1,7 @@
 ## Integrate the heat pump with existing gas boiler!
 Many houses are already equipped with a gas boiler for hot water and heating.
 
-This Howto shows an example how you could integrate a heat pump into an existing gas heating without disabling the gas heater. The controller for domestic hot water (9) is part of the mono-block heat pump. The additional three way valve switches between room heating and domestic hot water and is controlled by the heat pump controller. Three check valves are needed to guarantee the correct water flow.
+This Howto shows an example how to combine a heat pump with an existing gas boiler without disabling the gas boiler. The controller for domestic hot water (9) is part of the mono-block heat pump. The additional three way valve switches between room heating and domestic hot water and is controlled by the heat pump controller. Three check valves are needed to guarantee the correct water flow.
 
 ![Hydraulicplan](https://github.com/essagl/tuya-spring-boot-aircal-heat-pump-adapter/blob/master/documentation/images/Hydraulicplan-tree-way-valve-in-return-line.jpg)
 
