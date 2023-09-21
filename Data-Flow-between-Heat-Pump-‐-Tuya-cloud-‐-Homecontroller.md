@@ -3,6 +3,7 @@
 * The heat pump controller sends state updates using a tuya proprietary protocol to the tuya cloud services (blue).
 * The cloud services in return send state updates to the home controller using a messaging protocol (red).
 
+--
 
 * A client device (smartphone / PC) can send commands to the home controller (raspberry pi) (violet). 
 * The Home controller sends commands to the cloud services using the tuya API using https and json (violet).
