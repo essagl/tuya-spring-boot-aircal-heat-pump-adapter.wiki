@@ -1,4 +1,4 @@
-## Welcome to the Heat pump integration HowTo!
+## Integrate the heat pump with existing gas boiler!
 Many houses are already equipped with gas heating for hot water and heating.
 
 This Howto shows an example how you could integrate a heat pump into an existing gas heating without disabling the gas heater. The controller for domestic hot water (9) is part of the mono-block heat pump. The additional three way valve switches between room heating and domestic hot water and is controlled by the heat pump controller. Three check valves are needed to guarantee the correct water flow.
