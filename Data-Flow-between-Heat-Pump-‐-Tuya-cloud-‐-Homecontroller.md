@@ -1,0 +1,1 @@
+![HeatPumpCommunication](https://github.com/essagl/tuya-spring-boot-aircal-heat-pump-adapter/blob/master/documentation/images/HeatPumpCommunication-en.jpg)
